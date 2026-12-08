@@ -1,7 +1,9 @@
 
 h1{
     color:rgba(250, 250, 250, 0.925);
-    background-color:rgb(0, 60, 255);
+    background-color:rgb(54, 69, 117);
+     text-align: center;
+     border-radius: 10px;
 }
 
 
@@ -18,11 +20,11 @@ a p{
     transition:0.5s all;
 }
 a p:hover{
-background-color:rgb(0, 4, 255);
+background-color:rgb(94, 106, 134);
 transform: scale(1.2);
 transform: rotate3d(1, 1, 0, 45deg);
 border-style: solid;
-color: aliceblue;
+color: rgba(1, 0, 41, 0.925);
 animation: rodar3d 3s linear infinite;
 
 }
@@ -31,7 +33,8 @@ border-style: solid;
 }
 @keyframes rodar3d {
   0% {  transform: rotate3d(1,1,0,0deg);
-    color: rgb(1, 0, 51);
+    color: rgb(1, 0, 78);
+   
 }
    100% {  transform: rotate3d(1,1,0,360deg);
 }
@@ -39,7 +42,7 @@ border-style: solid;
 
 body{
 
-    background-color: cornflowerblue;
+    background-color: rgb(196, 188, 177);
 }
 
 

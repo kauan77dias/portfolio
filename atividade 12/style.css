@@ -1,37 +1,38 @@
-body {
-  font-family: Arial, sans-serif;
-  background-color: #f0f0f0;
-  text-align: center;
-  padding: 20px;
+h1{
+    color:rgba(250, 250, 250, 0.925);
+    background-color:rgb(54, 69, 117);
+     text-align: center;
+     border-radius: 10px;
 }
+a p{
+    background-color: aliceblue;
+    width: 25%;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 10px;
+    text-align: center;
+    margin: 15px auto;
+    transition:0.5s all;
+}
+a p:hover{
+background-color:rgb(94, 106, 134);
+transform: scale(1.2);
+transform: rotate3d(1, 1, 0, 45deg);
+border-style: solid;
+color: rgba(1, 0, 41, 0.925);
+animation: rodar3d 3s linear infinite;
+}
+a p:active{
+border-style: solid;
+}
+body{
 
+    background-color: rgb(196, 188, 177);
+}
 input {
   padding: 8px;
   margin: 5px;
   border: 1px solid #ccc;
   border-radius: 4px;
-}
-
-button {
-  padding: 10px 20px;
-  background-color: #007bff;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #0056b3;
-}
-
-#resultado {
-  font-weight: bold;
-  margin-top: 15px;
-}
-
-video {
-  max-width: 100%;
-  width: 400px;
-  margin-top: 15px;
+  text-align: center;
 }
